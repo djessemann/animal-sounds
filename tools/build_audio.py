@@ -21,7 +21,7 @@ C={
  # turkey: xc_433074, 0.24-1.45s + 0.3s silence + 4.68-5.88s, 150 Hz highpass (see README)
  'turkey':('/home/claude/assets/src/turkey_gobble.wav',0,None,0),
  'horse':('/home/claude/assets/src/freesound_437110.mp3',10.6,1.9,0,'highpass=f=80,volume=8dB'),  # Freesound 437110 HQ preview, CC0
- 'wolf':('/home/claude/assets/src/wolf.ogg',0,5.0,0),
+ 'cricket':('/home/claude/assets/src/freesound_102576.mp3',0.2,3.0,0,'highpass=f=1500,volume=30dB,afftdn=nf=-40'),  # Freesound 102576 HQ preview, CC BY 3.0
  'bear':('/home/claude/assets/src/bear.ogg',0,3.6,0),
  'bee':('/home/claude/assets/src/bee.ogg',5.0,3.5,0),
  'elephant':('/home/claude/assets/src/elephant.ogg',0,None,0),

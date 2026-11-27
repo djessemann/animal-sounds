@@ -40,7 +40,8 @@ background and show up the next time the app is opened.
 
 Web Audio API. All 24 clips are decoded into buffers when the page loads. Each tap stops the current
 source with a 30 ms fade and starts the new buffer at its `off` offset through a gain node set to its `gain`.
-Order of animals, button ring colors and display names are set in `tools/gen.py`.
+Order of animals, button ring colors (one per animal, matching its photo background) and display names
+are set in `tools/gen.py`.
 
 ## Credits and licenses
 
@@ -62,7 +63,7 @@ ND-licensed sounds (chickadee) are not trimmed or faded beyond their start offse
 - **Loon** — Bruce Lagerquist, xeno-canto XC436665 · CC BY-NC-SA 4.0
 - **Turkey** — Phil Brown, xeno-canto XC433074 (two gobbles joined) · CC BY-NC-SA 4.0
 - **Horse** — craigsmith, Freesound 437110 (Perfect Horse Whinny) · CC0
-- **Wolf** — Wikimedia Commons: Wolf howls.ogg · Public domain
+- **Cricket** — CGEffex, Freesound 102576 (Close persp. cricket chirping) · CC BY 3.0
 - **Bear** — Shizhao, Wikimedia Commons: Bear growl.ogg · CC BY 3.0
 - **Bee** — Mysid, Wikimedia Commons: Bombus buzz.ogg · Public domain
 - **Elephant** — தகவலுழவன், Wikimedia Commons: Elephant voice - trumpeting.ogg · CC0
@@ -88,7 +89,7 @@ ND-licensed sounds (chickadee) are not trimmed or faded beyond their start offse
 - **Loon** — John Picken, Commons: Gavia_immer_-Minocqua,_Wisconsin,_USA_-swimming-8.jpg · CC BY 2.0
 - **Turkey** — Riki7, Commons: Gall-dindi.jpg · Public domain
 - **Horse** — Dori, Commons: Horse_headshot_4397.jpg · CC BY-SA 3.0 US
-- **Wolf** — Mas3cf, Commons: Eurasian_wolf_2.jpg · CC BY-SA 4.0
+- **Cricket** (great green bush-cricket) — Олег Кудров (Oleg Kudrov), iNaturalist photo 151154153 · CC BY 4.0
 - **Bear** — Yathin S Krishnappa, Commons: 2010-kodiak-bear-1.jpg · CC BY-SA 3.0
 - **Bee** — Ivar Leidus, Commons: Bombus_lapidarius_-_Melilotus_officinalis_-_Tallinn.jpg · CC BY-SA 4.0
 - **Elephant** — Yathin S Krishnappa, Commons: Elephas_maximus_(Bandipur).jpg · CC BY-SA 3.0
@@ -96,5 +97,5 @@ ND-licensed sounds (chickadee) are not trimmed or faded beyond their start offse
 - **Whale** — Unknown author, Commons: Humpback_Whale_underwater_shot.jpg (cutout via Pelagica) · Public domain
 
 Photos are cropped and cut out from their backgrounds. Bird recordings come from xeno-canto (via the
-Papageno app's bundled set); farm sounds from the ESC-50 dataset (Freesound clips); other sounds and all
+Papageno app's bundled set); farm sounds from the ESC-50 dataset (Freesound clips); other sounds and nearly all
 photos from Wikimedia Commons, with licenses checked on each file's Commons page.

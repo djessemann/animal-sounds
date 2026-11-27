@@ -1,13 +1,17 @@
 import base64,json,html,os
 R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..')
 G=json.load(open(f'{R}/src/sound-settings.json'))
-order=['dog','cat','cow','pig','sheep','rooster','duck','frog','owl','cardinal','bluejay','chickadee','robin','crow','dove','loon','turkey','horse','wolf','bear','bee','elephant','whale','dolphin']
-ring=['#FF9EB5','#7CC8F2','#8FDDB0','#C6A6F5','#FFB880','#6FD3D0']
+order=['dog','cat','cow','pig','sheep','rooster','duck','frog','owl','cardinal','bluejay','chickadee','robin','crow','dove','loon','turkey','horse','bear','elephant','cricket','bee','whale','dolphin']
+# Ring color per animal. Each photo's pastel background is a tint of its ring color (see build_images.py),
+# so the color belongs to the animal, not to its position in the grid.
+P,B,G_,V,O,T='#FF9EB5','#7CC8F2','#8FDDB0','#C6A6F5','#FFB880','#6FD3D0'
+RING={'dog':P,'cat':B,'cow':G_,'pig':V,'sheep':O,'rooster':T,'duck':P,'frog':B,'owl':G_,'cardinal':V,'bluejay':O,'chickadee':T,
+      'robin':P,'crow':B,'dove':G_,'loon':V,'turkey':O,'horse':T,'bear':B,'bee':G_,'elephant':V,'whale':O,'dolphin':T,'cricket':P}
 items=[]
 for i,k in enumerate(order):
     img=base64.b64encode(open(f'{R}/assets/images/{k}.webp','rb').read()).decode()
     snd=base64.b64encode(open(f'{R}/assets/audio/{k}.mp3','rb').read()).decode()
-    items.append({'k':k,'i':img,'s':snd,'g':G[k]['gain'],'o':G[k]['off'],'c':ring[i%len(ring)]})
+    items.append({'k':k,'i':img,'s':snd,'g':G[k]['gain'],'o':G[k]['off'],'c':RING[k]})
 credits_snd=[
  ("Dog, rooster","ESC-50 dataset (K. J. Piczak), Freesound clips 191687, 154957","CC BY 3.0"),
  ("Cat, cow, pig, sheep, frog","ESC-50 dataset (K. J. Piczak), Freesound clips 214759, 16568, 253084, 119161, 15689","CC BY-NC 3.0"),
@@ -22,7 +26,7 @@ credits_snd=[
  ("Loon","Bruce Lagerquist, xeno-canto XC436665","CC BY-NC-SA 4.0"),
  ("Turkey","Phil Brown, xeno-canto XC433074","CC BY-NC-SA 4.0"),
  ("Horse","craigsmith, Freesound 437110 (Perfect Horse Whinny)","CC0"),
- ("Wolf","Wikimedia Commons: Wolf howls.ogg","Public domain"),
+ ("Cricket","CGEffex, Freesound 102576 (Close persp. cricket chirping)","CC BY 3.0"),
  ("Bear","Shizhao, Wikimedia Commons: Bear growl.ogg","CC BY 3.0"),
  ("Bee","Mysid, Wikimedia Commons: Bombus buzz.ogg","Public domain"),
  ("Elephant","தகவலுழவன், Wikimedia Commons: Elephant voice - trumpeting.ogg","CC0"),
@@ -48,7 +52,7 @@ credits_img=[
  ("Loon","John Picken, Commons: Gavia_immer_-Minocqua,_Wisconsin,_USA_-swimming-8.jpg","CC BY 2.0"),
  ("Turkey","Riki7, Commons: Gall-dindi.jpg","Public domain"),
  ("Horse","Dori, Commons: Horse_headshot_4397.jpg","CC BY-SA 3.0 US"),
- ("Wolf","Mas3cf, Commons: Eurasian_wolf_2.jpg","CC BY-SA 4.0"),
+ ("Cricket (great green bush-cricket)","Олег Кудров (Oleg Kudrov), iNaturalist photo 151154153","CC BY 4.0"),
  ("Bear","Yathin S Krishnappa, Commons: 2010-kodiak-bear-1.jpg","CC BY-SA 3.0"),
  ("Bee","Ivar Leidus, Commons: Bombus_lapidarius_-_Melilotus_officinalis_-_Tallinn.jpg","CC BY-SA 4.0"),
  ("Elephant","Yathin S Krishnappa, Commons: Elephas_maximus_(Bandipur).jpg","CC BY-SA 3.0"),

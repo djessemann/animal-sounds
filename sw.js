@@ -1,7 +1,7 @@
 // Offline support. The whole app (sounds, photos, font) lives inside index.html,
 // so storing these few files is enough to run with no connection.
 // Bump CACHE whenever any file changes so installed apps pick up the new version.
-var CACHE = 'animal-sounds-v5';
+var CACHE = 'animal-sounds-v6';
 var FILES = [
   './',
   './index.html',
