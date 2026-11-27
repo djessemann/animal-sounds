@@ -20,7 +20,7 @@ C={
  'loon':(B+'xc_436665.ogg',0,None,0),
  # turkey: xc_433074, 0.24-1.45s + 0.3s silence + 4.68-5.88s, 150 Hz highpass (see README)
  'turkey':('/home/claude/assets/src/turkey_gobble.wav',0,None,0),
- 'horse':('/home/claude/assets/src/horse.ogg',0,None,0),
+ 'horse':('/home/claude/assets/src/freesound_437110.mp3',10.6,1.9,0,'highpass=f=80,volume=8dB'),  # Freesound 437110 HQ preview, CC0
  'wolf':('/home/claude/assets/src/wolf.ogg',0,5.0,0),
  'bear':('/home/claude/assets/src/bear.ogg',0,3.6,0),
  'bee':('/home/claude/assets/src/bee.ogg',5.0,3.5,0),

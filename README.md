@@ -61,7 +61,7 @@ ND-licensed sounds (chickadee) are not trimmed or faded beyond their start offse
 - **Mourning dove** — Paul Marvin, xeno-canto XC153652 · CC BY-NC-SA 3.0
 - **Loon** — Bruce Lagerquist, xeno-canto XC436665 · CC BY-NC-SA 4.0
 - **Turkey** — Phil Brown, xeno-canto XC433074 (two gobbles joined) · CC BY-NC-SA 4.0
-- **Horse** — Hü, Wikimedia Commons: Wiehern.ogg · Public domain
+- **Horse** — craigsmith, Freesound 437110 (Perfect Horse Whinny) · CC0
 - **Wolf** — Wikimedia Commons: Wolf howls.ogg · Public domain
 - **Bear** — Shizhao, Wikimedia Commons: Bear growl.ogg · CC BY 3.0
 - **Bee** — Mysid, Wikimedia Commons: Bombus buzz.ogg · Public domain
