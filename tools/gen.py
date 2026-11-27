@@ -20,7 +20,7 @@ credits_snd=[
  ("Crow","Nathan Pieplow, xeno-canto XC114554","CC BY-NC-SA 3.0"),
  ("Mourning dove","Paul Marvin, xeno-canto XC153652","CC BY-NC-SA 3.0"),
  ("Loon","Bruce Lagerquist, xeno-canto XC436665","CC BY-NC-SA 4.0"),
- ("Turkey","Andrew Spencer, xeno-canto XC20875","CC BY-NC-ND 2.5"),
+ ("Turkey","Phil Brown, xeno-canto XC433074","CC BY-NC-SA 4.0"),
  ("Horse","Hü, Wikimedia Commons: Wiehern.ogg","Public domain"),
  ("Wolf","Wikimedia Commons: Wolf howls.ogg","Public domain"),
  ("Bear","Shizhao, Wikimedia Commons: Bear growl.ogg","CC BY 3.0"),
@@ -56,7 +56,7 @@ credits_img=[
  ("Whale","Unknown author, Commons: Humpback_Whale_underwater_shot.jpg (cutout via Pelagica)","Public domain"),
 ]
 def rows(lst): return ''.join(f'<li><b>{html.escape(a)}</b> — {html.escape(b)} · {html.escape(c)}</li>' for a,b,c in lst)
-credits=f'<h2>Sounds</h2><ul>{rows(credits_snd)}</ul><h2>Photos</h2><ul>{rows(credits_img)}</ul><p>Sound clips trimmed and faded (except ND-licensed ones). Photos cropped and cut out from their backgrounds. Title font: Space Mono (SIL Open Font License). License texts: creativecommons.org/licenses</p>'
+credits=f'<h2>Sounds</h2><ul>{rows(credits_snd)}</ul><h2>Photos</h2><ul>{rows(credits_img)}</ul><p>Sound clips trimmed and faded (except the ND-licensed one). Photos cropped and cut out from their backgrounds. Title font: Space Mono (SIL Open Font License). License texts: creativecommons.org/licenses</p>'
 tiles=''.join(f'<button class="t" data-i="{n}" style="--c:{it["c"]}" aria-label="{it["k"]}"><img src="data:image/webp;base64,{it["i"]}" alt="" draggable="false"></button>' for n,it in enumerate(items))
 data=json.dumps([[it['s'],it['g'],it['o']] for it in items])
 NAMES={'bluejay':'blue jay','dove':'mourning dove','bee':'bumblebee','whale':'humpback whale'}
