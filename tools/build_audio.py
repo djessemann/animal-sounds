@@ -18,7 +18,7 @@ C={
  'crow':(B+'xc_114554.ogg',0,None,0),
  'dove':(B+'xc_153652.ogg',0,None,0),
  'loon':(B+'xc_436665.ogg',0,None,0),
- 'turkey':(B+'xc_20875.ogg',0,None,1),
+ 'turkey':('/home/claude/assets/src/freesound_874270.mp3',0.08,None,0,'highpass=f=150,afftdn=nf=-35,volume=-4dB'),  # Freesound 874270 HQ preview, CC0
  'horse':('/home/claude/assets/src/horse.ogg',0,None,0),
  'wolf':('/home/claude/assets/src/wolf.ogg',0,5.0,0),
  'bear':('/home/claude/assets/src/bear.ogg',0,3.6,0),

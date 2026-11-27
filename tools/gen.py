@@ -20,7 +20,7 @@ credits_snd=[
  ("Crow","Nathan Pieplow, xeno-canto XC114554","CC BY-NC-SA 3.0"),
  ("Mourning dove","Paul Marvin, xeno-canto XC153652","CC BY-NC-SA 3.0"),
  ("Loon","Bruce Lagerquist, xeno-canto XC436665","CC BY-NC-SA 4.0"),
- ("Turkey","Andrew Spencer, xeno-canto XC20875","CC BY-NC-ND 2.5"),
+ ("Turkey","TheKingOfGeeks360, Freesound 874270 (Turkey Gobble, Close Perspective)","CC0"),
  ("Horse","Hü, Wikimedia Commons: Wiehern.ogg","Public domain"),
  ("Wolf","Wikimedia Commons: Wolf howls.ogg","Public domain"),
  ("Bear","Shizhao, Wikimedia Commons: Bear growl.ogg","CC BY 3.0"),
