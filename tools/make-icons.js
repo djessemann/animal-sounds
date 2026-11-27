@@ -5,17 +5,13 @@ const fs = require('fs');
 const path = require('path');
 
 const R = path.join(__dirname, '..');
-const Y = '#FFE066', GOLD = '#9A7400', PINK = '#FF9EB5', PINK_IN = '#FFDAE3';
+const Y = '#FFE066', GOLD = '#9A7400';
 
-// The mark: an app button with bear ears and a sound wave. `s` scales it around the center
-// (smaller for the maskable icon so the ears stay inside Android's safe zone).
+// The mark: a cardinal silhouette (crest, cone beak, long tail), hand-drawn to match the app's bird.
+// `s` scales it around the center (smaller for the maskable icon so the tail stays inside Android's safe zone).
+const BIRD = 'M 104,208 C 128,192 152,178 176,168 C 186,140 206,118 228,104 C 246,92 262,80 282,66 C 270,96 262,128 268,154 C 292,170 316,202 328,242 C 336,272 342,298 354,320 L 452,424 L 422,456 L 336,372 C 306,392 258,398 222,380 C 182,360 160,320 160,272 C 160,258 162,246 166,236 C 150,230 128,220 104,208 Z';
 function mark(s = 1) {
-  return `<g transform="translate(256 256) scale(${s}) translate(-256 -256)">
-<g fill="${PINK}"><circle cx="150" cy="168" r="62"/><circle cx="362" cy="168" r="62"/><circle cx="256" cy="290" r="150"/></g>
-<g fill="#fff"><circle cx="150" cy="152" r="62"/><circle cx="362" cy="152" r="62"/><circle cx="256" cy="274" r="150"/></g>
-<g fill="${PINK_IN}"><circle cx="150" cy="152" r="46"/><circle cx="362" cy="152" r="46"/><circle cx="256" cy="274" r="134"/></g>
-<path d="M 164,280 C 184,210 206,350 236,246 C 262,160 278,368 304,254 C 318,204 334,322 348,278" fill="none" stroke="${GOLD}" stroke-width="24" stroke-linecap="round"/>
-</g>`;
+  return `<g transform="translate(256 256) scale(${s}) translate(-256 -256)"><path transform="translate(-19 -4)" d="${BIRD}" fill="${GOLD}"/></g>`;
 }
 const svg = ({ s = 1, rx = 0 } = {}) =>
   `<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512"><rect width="512" height="512" rx="${rx}" fill="${Y}"/>${mark(s)}</svg>`;
@@ -36,14 +32,13 @@ function ogHtml() {
 html,body{margin:0;width:1200px;height:630px;background:${Y};overflow:hidden}
 body{display:flex;align-items:center;justify-content:space-between;padding:0 80px 0 90px;box-sizing:border-box}
 .l{display:flex;flex-direction:column;align-items:flex-start}
-.l svg{width:150px;height:150px;margin:0 0 26px -16px}
-h1{margin:0;font:700 76px/1.02 SM,monospace;letter-spacing:.02em;color:${GOLD}}
-p{margin:26px 0 0;font:700 25px/1.4 SM,monospace;letter-spacing:.03em;color:#B8921A}
+.l svg{width:170px;height:170px;margin:0 0 22px -22px}
+h1{margin:0;font:700 84px/1.02 SM,monospace;letter-spacing:.02em;color:${GOLD}}
 .g{display:grid;grid-template-columns:repeat(3,128px);gap:34px 26px}
 .t{width:128px;height:128px;border-radius:50%;background:#fff;box-shadow:0 0 0 7px #fff,0 11px 0 7px var(--c)}
 .t img{width:100%;height:100%;border-radius:50%;display:block}
 </style></head><body>
-<div class="l"><svg viewBox="0 0 512 512">${mark(1)}</svg><h1>animal<br>sounds</h1><p>tap a photo · hear the animal<br>24 animals · works offline</p></div>
+<div class="l"><svg viewBox="0 0 512 512">${mark(1)}</svg><h1>animal<br>sounds</h1></div>
 <div class="g">${tiles}</div>
 </body></html>`;
 }
@@ -64,7 +59,7 @@ p{margin:26px 0 0;font:700 25px/1.4 SM,monospace;letter-spacing:.03em;color:#B89
   await shot(sized(svg(), 180), 180, 180, 'apple-touch-icon.png');   // iOS rounds the corners itself
   await shot(sized(svg({ rx: 112 }), 192), 192, 192, 'icon-192.png');
   await shot(sized(svg({ rx: 112 }), 512), 512, 512, 'icon-512.png');
-  await shot(sized(svg({ s: 0.84 }), 512), 512, 512, 'icon-maskable-512.png');
+  await shot(sized(svg({ s: 0.78 }), 512), 512, 512, 'icon-maskable-512.png');
   await shot(sized(svg({ rx: 112 }), 32), 32, 32, 'favicon-32.png');
   await shot(ogHtml(), 1200, 630, 'og.png');
   await b.close();

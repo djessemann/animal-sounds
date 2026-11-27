@@ -1,6 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512"><rect width="512" height="512" rx="112" fill="#FFE066"/><g transform="translate(256 256) scale(1) translate(-256 -256)">
-<g fill="#FF9EB5"><circle cx="150" cy="168" r="62"/><circle cx="362" cy="168" r="62"/><circle cx="256" cy="290" r="150"/></g>
-<g fill="#fff"><circle cx="150" cy="152" r="62"/><circle cx="362" cy="152" r="62"/><circle cx="256" cy="274" r="150"/></g>
-<g fill="#FFDAE3"><circle cx="150" cy="152" r="46"/><circle cx="362" cy="152" r="46"/><circle cx="256" cy="274" r="134"/></g>
-<path d="M 164,280 C 184,210 206,350 236,246 C 262,160 278,368 304,254 C 318,204 334,322 348,278" fill="none" stroke="#9A7400" stroke-width="24" stroke-linecap="round"/>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512"><rect width="512" height="512" rx="112" fill="#FFE066"/><g transform="translate(256 256) scale(1) translate(-256 -256)"><path transform="translate(-19 -4)" d="M 104,208 C 128,192 152,178 176,168 C 186,140 206,118 228,104 C 246,92 262,80 282,66 C 270,96 262,128 268,154 C 292,170 316,202 328,242 C 336,272 342,298 354,320 L 452,424 L 422,456 L 336,372 C 306,392 258,398 222,380 C 182,360 160,320 160,272 C 160,258 162,246 166,236 C 150,230 128,220 104,208 Z" fill="#9A7400"/></g></svg>
